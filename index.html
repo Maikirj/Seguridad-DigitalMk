@@ -1,0 +1,476 @@
+!<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<title>Cyber Shield | Seguridad Digital</title>
+
+<style>
+
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+    font-family: Arial, Helvetica, sans-serif;
+}
+
+html{
+    scroll-behavior:smooth;
+}
+
+body{
+    background:#070b14;
+    color:white;
+    overflow-x:hidden;
+}
+
+/* ===== HEADER ===== */
+
+header{
+    width:100%;
+    padding:20px 8%;
+    display:flex;
+    justify-content:space-between;
+    align-items:center;
+    background:#0f172a;
+    border-bottom:1px solid #1e293b;
+    position:sticky;
+    top:0;
+    z-index:1000;
+}
+
+.logo{
+    font-size:30px;
+    font-weight:bold;
+    color:#38bdf8;
+}
+
+nav a{
+    color:#cbd5e1;
+    text-decoration:none;
+    margin-left:25px;
+    transition:0.3s;
+    font-size:16px;
+}
+
+nav a:hover{
+    color:#38bdf8;
+}
+
+/* ===== HERO ===== */
+
+.hero{
+    min-height:100vh;
+    display:flex;
+    align-items:center;
+    justify-content:center;
+    text-align:center;
+    padding:40px;
+    background:
+    linear-gradient(rgba(0,0,0,.7), rgba(0,0,0,.8)),
+    url('https://images.unsplash.com/photo-1516321318423-f06f85e504b3?q=80&w=1200&auto=format&fit=crop')
+    center/cover;
+}
+
+.hero-content{
+    max-width:900px;
+}
+
+.hero h1{
+    font-size:65px;
+    margin-bottom:25px;
+    color:#38bdf8;
+}
+
+.hero p{
+    font-size:22px;
+    line-height:1.8;
+    color:#dbeafe;
+    margin-bottom:35px;
+}
+
+.btn{
+    display:inline-block;
+    padding:16px 35px;
+    background:#38bdf8;
+    color:black;
+    border-radius:10px;
+    text-decoration:none;
+    font-weight:bold;
+    transition:0.3s;
+}
+
+.btn:hover{
+    transform:scale(1.05);
+    background:#0ea5e9;
+}
+
+/* ===== SECCIONES ===== */
+
+section{
+    padding:90px 8%;
+}
+
+.title{
+    text-align:center;
+    font-size:42px;
+    margin-bottom:50px;
+    color:#38bdf8;
+}
+
+/* ===== TARJETAS ===== */
+
+.cards{
+    display:grid;
+    grid-template-columns:repeat(auto-fit, minmax(270px,1fr));
+    gap:30px;
+}
+
+.card{
+    background:#111827;
+    padding:30px;
+    border-radius:18px;
+    border:1px solid #1f2937;
+    transition:0.3s;
+}
+
+.card:hover{
+    transform:translateY(-10px);
+    border-color:#38bdf8;
+    box-shadow:0 0 20px rgba(56,189,248,.2);
+}
+
+.card h3{
+    color:#38bdf8;
+    margin-bottom:15px;
+    font-size:25px;
+}
+
+.card p{
+    line-height:1.7;
+    color:#cbd5e1;
+}
+
+/* ===== INFO ===== */
+
+.info{
+    background:#0b1120;
+}
+
+.info-container{
+    display:grid;
+    grid-template-columns:1fr 1fr;
+    gap:50px;
+    align-items:center;
+}
+
+.info-text h2{
+    color:#38bdf8;
+    font-size:40px;
+    margin-bottom:20px;
+}
+
+.info-text p{
+    line-height:1.9;
+    color:#d1d5db;
+    margin-bottom:15px;
+}
+
+.info-image img{
+    width:100%;
+    border-radius:20px;
+}
+
+/* ===== LISTA ===== */
+
+.tips{
+    background:#020617;
+}
+
+.tip{
+    background:#111827;
+    padding:25px;
+    margin-bottom:20px;
+    border-left:5px solid #38bdf8;
+    border-radius:10px;
+}
+
+.tip h4{
+    margin-bottom:10px;
+    color:#38bdf8;
+    font-size:22px;
+}
+
+.tip p{
+    line-height:1.8;
+    color:#cbd5e1;
+}
+
+/* ===== EQUIPO ===== */
+
+.team{
+    background:#0f172a;
+}
+
+.team-box{
+    max-width:800px;
+    margin:auto;
+    background:#111827;
+    padding:40px;
+    border-radius:20px;
+    border:1px solid #1e293b;
+}
+
+.team-box ul{
+    list-style:none;
+}
+
+.team-box li{
+    padding:12px 0;
+    border-bottom:1px solid #1f2937;
+    color:#dbeafe;
+    font-size:18px;
+}
+
+.team-box li:last-child{
+    border:none;
+}
+
+/* ===== FOOTER ===== */
+
+footer{
+    background:black;
+    text-align:center;
+    padding:25px;
+    color:#94a3b8;
+    border-top:1px solid #1e293b;
+}
+
+/* ===== RESPONSIVE ===== */
+
+@media(max-width:900px){
+
+    .info-container{
+        grid-template-columns:1fr;
+    }
+
+    .hero h1{
+        font-size:45px;
+    }
+
+    .hero p{
+        font-size:18px;
+    }
+
+}
+
+@media(max-width:700px){
+
+    nav{
+        display:none;
+    }
+
+    .hero h1{
+        font-size:38px;
+    }
+
+}
+
+</style>
+</head>
+
+<body>
+
+<!-- HEADER -->
+
+<header>
+
+<div class="logo">Cyber Shield</div>
+
+<nav>
+    <a href="#inicio">Inicio</a>
+    <a href="#riesgos">Riesgos</a>
+    <a href="#importancia">Importancia</a>
+    <a href="#consejos">Consejos</a>
+    <a href="#equipo">Equipo</a>
+</nav>
+
+</header>
+
+<!-- HERO -->
+
+<section class="hero" id="inicio">
+
+<div class="hero-content">
+
+<h1>Seguridad Digital para Estudiantes</h1>
+
+<p>
+La seguridad digital es fundamental para proteger nuestra información,
+cuentas, dispositivos y privacidad mientras usamos internet, redes sociales
+o plataformas escolares. Actualmente, los jóvenes pasan gran parte de su
+tiempo conectados, por lo que aprender a navegar de forma segura es esencial.
+</p>
+
+<a href="#consejos" class="btn">Descubrir consejos</a>
+
+</div>
+
+</section>
+
+<!-- RIESGOS -->
+
+<section id="riesgos">
+
+<h2 class="title">Principales Amenazas Digitales</h2>
+
+<div class="cards">
+
+<div class="card">
+<h3>Phishing</h3>
+<p>
+Consiste en engañar a las personas mediante correos, mensajes o páginas falsas
+para obtener contraseñas, información bancaria o datos personales.
+</p>
+</div>
+
+<div class="card">
+<h3>Malware</h3>
+<p>
+Son programas maliciosos que pueden dañar dispositivos, robar información o
+controlar equipos sin autorización.
+</p>
+</div>
+
+<div class="card">
+<h3>Robo de identidad</h3>
+<p>
+Ocurre cuando alguien utiliza información personal de otra persona para hacerse
+pasar por ella en redes sociales o plataformas digitales.
+</p>
+</div>
+
+<div class="card">
+<h3>Ciberacoso</h3>
+<p>
+El acoso en internet puede afectar emocionalmente a los estudiantes mediante
+amenazas, insultos o difusión de contenido privado.
+</p>
+</div>
+
+</div>
+
+</section>
+
+<!-- IMPORTANCIA -->
+
+<section class="info" id="importancia">
+
+<div class="info-container">
+
+<div class="info-text">
+
+<h2>¿Por qué es importante la seguridad digital?</h2>
+
+<p>
+La tecnología forma parte de la vida diaria de millones de estudiantes.
+Desde tareas escolares hasta redes sociales y videojuegos, gran parte de
+la información personal se comparte en internet.
+</p>
+
+<p>
+Tener buenos hábitos digitales ayuda a prevenir robos de cuentas,
+estafas, pérdida de información y problemas de privacidad.
+</p>
+
+<p>
+Además, la educación digital fomenta el uso responsable de la tecnología
+y ayuda a crear espacios virtuales más seguros para todos.
+</p>
+
+</div>
+
+<div class="info-image">
+
+<img src="https://images.unsplash.com/photo-1516321497487-e288fb19713f?q=80&w=1200&auto=format&fit=crop">
+
+</div>
+
+</div>
+
+</section>
+
+<!-- CONSEJOS -->
+
+<section class="tips" id="consejos">
+
+<h2 class="title">Consejos para Navegar Seguro</h2>
+
+<div class="tip">
+<h4>Utiliza contraseñas seguras</h4>
+<p>
+Crea contraseñas difíciles de adivinar utilizando letras mayúsculas,
+minúsculas, números y símbolos.
+</p>
+</div>
+
+<div class="tip">
+<h4>Activa la verificación en dos pasos</h4>
+<p>
+Este método agrega una capa extra de seguridad para evitar accesos no autorizados.
+</p>
+</div>
+
+<div class="tip">
+<h4>No compartas información privada</h4>
+<p>
+Evita publicar datos personales como dirección, escuela, teléfono o contraseñas.
+</p>
+</div>
+
+<div class="tip">
+<h4>Evita enlaces sospechosos</h4>
+<p>
+No abras links desconocidos enviados por mensajes o correos extraños.
+</p>
+</div>
+
+<div class="tip">
+<h4>Mantén actualizado tu dispositivo</h4>
+<p>
+Las actualizaciones corrigen errores de seguridad y protegen tus equipos.
+</p>
+</div>
+
+</section>
+
+<!-- EQUIPO -->
+
+<section class="team" id="equipo">
+
+<h2 class="title">Integrantes del Equipo</h2>
+
+<div class="team-box">
+
+<ul>
+<li>Maite Hernández Flores</li>
+<li>Germajhony S. Alanís Reyes</li>
+<li>Diego A. Iniesta Armengolt</li>
+<li>Nadia Carreto</li>
+<li>Caterin Ramírez de la Cruz</li>
+<li>Heidi Barranco de la Cruz</li>
+</ul>
+
+</div>
+
+</section>
+
+<!-- FOOTER -->
+
+<footer>
+© 2026 Cyber Shield | Proyecto Escolar sobre Seguridad Digital
+</footer>
+
+</body>
+</html>
